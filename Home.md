@@ -15,3 +15,5 @@ First part of the name describes which general development area the branch is co
 
 The second part of the name is supposed to be more specific, making clear exactly what feature the branch is concerned with.
 
+### for instructions on how to use git klick on this link:
+https://www.git-tower.com/blog/posts/git-cheat-sheet
